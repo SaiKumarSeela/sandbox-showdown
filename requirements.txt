@@ -1,0 +1,31 @@
+# ── Core framework ────────────────────────────────────────────────────────────
+rich>=13.0.0                    # Console output, tables, panels
+python-dotenv>=1.0.0            # Load .env files for local development
+
+# ── Provider SDKs (install only what you need) ────────────────────────────────
+# E2B — Firecracker microVMs
+e2b-code-interpreter>=1.0.0     # pip install e2b-code-interpreter
+
+# Modal — gVisor containers
+modal>=0.60.0                   # pip install modal
+
+# Koyeb — Ephemeral containers
+koyeb-sdk>=0.1.0                # pip install koyeb-sdk (beta)
+
+# Alibaba OpenSandbox — OSS, self-hostable
+# opensandbox>=0.1.0            # Install from: https://github.com/alibaba/OpenSandbox/sdks
+
+# NVIDIA OpenShell — GPU-accelerated
+# nvidia-openshell-sdk>=0.1.0   # Install from NVIDIA Developer Portal
+
+# ── Dev / demo tools ─────────────────────────────────────────────────────────
+pytest>=7.0
+pytest-asyncio>=0.23
+
+python-dotenv
+pandas 
+matplotlib 
+seaborn 
+numpy
+python-dateutil
+nemo-toolkit
